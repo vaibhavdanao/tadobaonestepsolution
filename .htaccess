@@ -1,0 +1,12 @@
+RewriteEngine On
+RewriteBase /tadoba1/
+
+# Hide index.php
+RewriteCond %{REQUEST_URI} ^/tadoba1/index\.php
+RewriteRule ^index\.php(.*)$ /tadoba1/$1 [R=301,L]
+
+
+# Redirect /services to index.php
+RewriteRule ^services$ index.php [L]
+RewriteRule ^about$ index.php [L]
+RewriteRule ^contact$ index.php [L]
